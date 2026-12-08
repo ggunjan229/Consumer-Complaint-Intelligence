@@ -65,7 +65,7 @@ An end-to-end analytics pipeline and business intelligence system built on **15.
 [Colab / Python: Chunked Extraction & Type Casting]
                   │
                   ▼
-[Cleaned Compressed Storage (Parquet Format, ~80% size reduction)]
+[Cleaned Compressed Storage (Parquet Format, ~89.4% size reduction)]
                   │
                   ▼
 [DuckDB Analytics Engine: Schemas, DDL, CTEs, Window Functions (DENSE_RANK, LAG)]
